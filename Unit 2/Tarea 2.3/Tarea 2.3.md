@@ -30,7 +30,7 @@
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-20-59-47-image.png)
+   <img width="491" height="76" alt="Evidencia 1, parte 1" src="https://github.com/user-attachments/assets/ea010554-2731-4318-a3f3-d17b20b63d9f" />
    
    Considerando que inicialmente se tenían 813.366, se eliminaron 4.680 variantes por datos perdidos.
 3. *¿Cuántos individuos tenían una tasa de datos perdidos mayor a 0.02?*
@@ -44,7 +44,7 @@
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-21-03-10-image.png)
+   <img width="550" height="188" alt="Evidencia 2, parte 1" src="https://github.com/user-attachments/assets/a7420fea-a08a-4733-b850-2effc47e1c29" />
    
    En base a ello se podría decir que al mantenerse los 48 individuos iniciales, no hubo individuos eliminados por pérdida de datos al aplicar el filtrado.
 4. *Basados en los histogramas y en sus cálculos, ¿qué valores umbrales de datos perdidos para muestras y SNPs sugeriría?*
@@ -63,7 +63,7 @@
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-21-13-56-image.png)
+   <img width="540" height="160" alt="Evidencia 1, Parte 2" src="https://github.com/user-attachments/assets/161eb3b8-1453-45b3-b505-37a1f02cfc4a" />
    
    Se eliminaron 3 individuos por discrepancia de sexo.
 2. *¿Qué riesgo(s) se corre(n) si no se eliminaran?*
@@ -90,8 +90,8 @@
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-21-46-30-image.png)
-   
+   <img width="484" height="144" alt="Evidencia 1, PArte 3" src="https://github.com/user-attachments/assets/06a65e78-1f0f-47ca-b57b-402ad27593b9" />
+
    Considerando que luego del filtrado de variantes en cromosomas sexuales, quedan 557.922 variantes autosomales, el restante,  16.702 SNP's, corresponden a SNP's en cromosomas sexuales
 3. *¿Como calcularía el número de cromosomas que porta cada uno de los alelos para cada SNP?*
    
@@ -122,14 +122,15 @@
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-22-12-27-image.png)
+   <img width="476" height="115" alt="Evidencia 1, PARte 5" src="https://github.com/user-attachments/assets/eb3eed19-ff89-47a6-a664-bd36778513f0" />
    
    346.968 variantes estaban en LD, por lo tanto, 103.214 SNP's se encuentran en equilibrio de ligamiento.
 2. *¿Cuántos SNPs se eliminaron por estar en regiones de inversiones conocidas?*
    
    Del código anterior, la sección con la flag `--range` señala directamente lo siguiente:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-22-16-55-image.png)
+   <img width="461" height="87" alt="Evidencia 2, PARte 5" src="https://github.com/user-attachments/assets/b90c5816-38e9-4394-b8cb-5263cced79ef" />
+
    
    Por lo tanto, 7.915 variantes fueron eliminadas de regiones conocidas.
 3. *¿Cuántos individuos quedaron luego del filtro de parentesco?*
@@ -142,7 +143,7 @@
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-22-23-37-image.png)
+   <img width="488" height="128" alt="Evidencia 3, PARte 5" src="https://github.com/user-attachments/assets/4bb73364-a767-4111-90a2-c6ffeb08eeaf" />
    
    De lo obtenido anteriormente se analizarán individuos que generan problemas de parentesco para elimiarlos con el código:
    
@@ -155,7 +156,7 @@
    
    Al visualizar el archivo con el código `less pihat_min0.2.genome`, se observa lo siguiente:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-22-28-47-image.png)
+   <img width="766" height="708" alt="Evidencia 4, PARte 5" src="https://github.com/user-attachments/assets/d32dc0b9-6e4e-4ef9-8f06-73b1a0de25fe" />
    
    Con esta información es posible decir que el mayor coeficiente de parentesco efectivamente aceptado es entre `ARI008` y `ARI0019` (0.2005).
 
@@ -167,7 +168,7 @@
    
    *Component 2 vs 3*
    
-   ![](https://github.com/seJorquera/Tareas_BioinfRepro2025_SJA/raw/main/Unidad2/Tarea2.2/figures/MDS2.png)
+   <img width="623" height="620" alt="Componente 2 y 3" src="https://github.com/user-attachments/assets/ec50713c-340b-4a81-8930-3e9d395214ec" />
    
    De esta figura se puede decir que el componente 3 captura de forma específica la variación genética propia de las poblaciones nativas americanas (Mapuche y Aymara), separándolas de las poblaciones de referencia mundiales. A su vez, la distribución en diagonal de AMR refleja un gradiente claro de mezcla genómica entre el componente nativo americano y el componente europeo.
    
@@ -175,7 +176,7 @@
    
    *Component 3 vs 4*
    
-   ![MDS3.png](https://github.com/seJorquera/Tareas_BioinfRepro2025_SJA/blob/main/Unidad2/Tarea2.2/figures/MDS3.png?raw=true)
+   <img width="648" height="637" alt="Componente 3 y 4" src="https://github.com/user-attachments/assets/2c6f04a1-1209-42ce-be5e-fb77947dfc41" />
 
 De esta figura se puede decir que mientras que el componente 3 sigue distinguiendo con claridad la ancestría nativa americana de las referencias globales, el Componente 4 revela una heterogeneidad o subestructura interna importante dentro del panel de referencia europeo (EUR) que no era tan evidente en las dimensiones anteriores.
 
@@ -191,7 +192,7 @@ De esta figura se puede decir que mientras que el componente 3 sigue distinguien
    
    Resultado de la ejecución:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-20-23-04-42-image.png)
+   <img width="558" height="60" alt="Evidencia 1, parte 1 paso 4" src="https://github.com/user-attachments/assets/e4f7d598-b1b8-4c9a-8745-871c02acf449" />
    
    Como resultado quedaron 70.534 variantes y 671 personas pasaron el filtro.
 2. *ADMIXTURE asume que los individuos no están emparentados. Sin embargo, no realizamos ningún filtro. ¿Por qué?*
