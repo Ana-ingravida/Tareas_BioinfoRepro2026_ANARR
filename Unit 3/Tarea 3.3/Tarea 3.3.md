@@ -14,7 +14,7 @@
 
 *a) Copie una captura de imagen de la predicción (5 pt):*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-09-21-14-59-image.png)
+<img width="993" height="571" alt="Captura Boltz2" src="https://github.com/user-attachments/assets/9e44eb3b-3754-4390-950c-ab46d178001e" />
 
 *Figura 1:* La captura corresponde a una simulación en la plataforma Boltz-2, se divide en dos secciones, la sección de la izquierda muestra los componentes involucrados en la simulación del complejo (secuencia de la proteína GRB2 y el inhibidor colocado como ligando cuyo código corresponde a ZLY); en la sección de la derecha se observa el complejo formado y datos referentes a la Potencia de unión y al Binding Affinity Likelihood.
 *b) Explique brevemente si la predicción del complejo proteína-inhibidor es confiable basándose en el test de distancias locales (plddt) y en la probabilidad de unión (affinity likelihood) (2,5 pt):*
@@ -29,7 +29,7 @@ El color amarillo/verde en el modelo 3D indica un pLDDT entre 70 y 90, según lo
 
 *a) Copie una captura de imagen de la predicción de Alphafold3 (5 pt):*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-09-22-01-22-image.png)
+<img width="973" height="527" alt="Captura AlphaFord 3" src="https://github.com/user-attachments/assets/415ba9c6-1255-4f75-9154-b1043eab8a5f" />
 
 *Figura 2:* La captura corresponde a una simulación en la plataforma Alphafold3, se divide en dos secciones, la sección de la izquierda muestra el modelo 3D generado de la proteína GRB2; en la sección de la derecha se observa el gráfico correspondiente al puntaje PAE.
 
