@@ -24,3 +24,9 @@ The author of this repository is the student **TM. Ana Ramírez Rivas**, who bel
 *Expected learning outcome: Understanding the generation and analysis of genomic data.*
 
 [Unit 3](https://github.com/Ana-ingravida/Tareas_BioinfoRepro2026_ANARR/tree/main/Unit%203)
+
+
+### Unit 4: Transcriptome analysis
+*Expected learning outcome: Understanding differential expression analysis, functional analysis, and RNA-seq.*
+
+[Unit 4]()
