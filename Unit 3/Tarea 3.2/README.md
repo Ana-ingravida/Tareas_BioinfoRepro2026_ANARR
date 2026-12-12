@@ -12,7 +12,7 @@ Muestra de paciente elegida para trabajar: **PAC02**
 
 *Pregunta 1.1 En la primera variante, ¿cuántas lecturas apoyan el alelo alternativo en el **tumor** y cuántas en el **normal**? ¿Por qué es importante que el normal tenga casi 0 lecturas alternativas?*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-21-29-48-image.png)
+<img width="894" height="218" alt="Figura 0" src="https://github.com/user-attachments/assets/cb6334f0-d81f-4930-bb3e-83613caa9e25" />
 
 *Figura 1:* Se muestra la información referente a la primera variante reportada en el archivo VCF tanto para la muestra normal como para la muestra de tumor.
 
@@ -26,11 +26,11 @@ Es importante que el normal tenga 0 lecturas alternativas debido a que en este t
 
 *Pregunta 2.2 En la Fig. 2B, ¿qué pacientes muestran una persistencia por encima del ruido de fondo que definen las muestras con 0 % de tumor? ¿Por qué PAC05 es tan distinto?*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-21-41-04-image.png)
+<img width="388" height="151" alt="Tabla 1" src="https://github.com/user-attachments/assets/f08bcc54-000f-4266-b2d5-acedeaa212da" />
 
 *Tabla 1:* En esta tabla se muestra la persistencia de la cohorte, con estos datos se construye el panel B de la Figura 2, que se muestra a continuación.
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-21-28-21-Figura%202_Pac02%20%20Persistencia%20clonal%20y%20límites%20de%20detección.png)
+<img width="1229" height="655" alt="Figura 2_Pac02  Persistencia clonal y límites de detección" src="https://github.com/user-attachments/assets/9945bf2a-c595-45ac-bc27-734312bcbba8" />
 
 *Figura 2:* En este gráfico se muestran 3 paneles, los cuales corresponden a: A) Frecuencia Alélica de la Variante (VAF) en diagnóstico (D) y mastectomía (M), B) Persistencia y C) Potencia.
 
@@ -45,7 +45,7 @@ También se podría decir que aunque se estimó un 3,97% de pureza en PAC05, la 
 
 *Pregunta 3.1 El umbral de TMB alto aprobado por la FDA para pembrolizumab, de forma agnóstica al tumor, es **≥ 10 mut/Mb** (medido con el panel FoundationOne CDx). ¿Alguno de estos tumores lo alcanza? ¿Por qué no es trivial comparar una TMB de WES con una de panel?*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-22-00-58-image.png)
+<img width="301" height="136" alt="Tabla 2" src="https://github.com/user-attachments/assets/8d5fb1ca-6077-4448-9ea0-4e96cde2ec15" />
 
 *Tabla 2:* En esta tabla se muestra el subtipo de cancer de mama (tumor) de cada paciente y consecuencias funcionales y carga mutacional (TMB).
 
@@ -60,11 +60,11 @@ Los datos de la cohorte provienen de secuenciación de exoma completo (WES), mie
 
 *Pregunta 3.7 El WES captura ~1–2 % del genoma. ¿Por qué Manta detecta tan pocas SV en estos exomas, y qué tecnología usarías para caracterizarlas (WGS, lecturas largas)? Las fusiones de Arriba vienen del **ARN**: ¿qué evidencia mínima pedirías para considerar una fusión real y "accionable" (por ejemplo, NTRK)?*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-22-34-18-image.png)
+<img width="168" height="156" alt="Tabla 3" src="https://github.com/user-attachments/assets/214924fe-dc09-4f2d-9e82-33895d67ca41" />
 
 *Tabla 3:* En esta tabla se muestran las variantes estructurales identificadas en cada paciente (se consideran las muestras M, que corresponden a mastectomía y las muestras D, que corresponden a diagnóstico).
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-22-37-34-image.png)
+<img width="693" height="260" alt="Tabla 4 Pac02" src="https://github.com/user-attachments/assets/e5ed5c68-dbce-4ad4-9cc8-21da2d43dd62" />
 
 *Tabla 4:* Esta tabla corresponde a un subconjunto filtrado (PAC02) del objeto fus (las fusiones génicas detectadas por Arriba, de la Tabla 3). 
 
@@ -87,11 +87,11 @@ Para validar una fusión de ARN pediría:
 
 *Pregunta 4.1 La CYT baja de D a M en casi todos los pacientes. ¿Es "inmunosupresión por el tratamiento"? Mira EPCAM y COL1A1: ¿cómo cambia la composición del tejido? ¿Qué método usarías para separar composición de estado celular (deconvolución, scRNA-seq, transcriptómica espacial).*
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-23-14-33-image.png)
+<img width="564" height="189" alt="Tabla 5" src="https://github.com/user-attachments/assets/b5b140f1-99af-41db-a0f7-a1546e8f878d" />
 
 *Tabla 5:*  En esta tabla se integran los datos clínicos, histopatológicos y de expresión génica (firmas transcriptómicas) pareados al diagnóstico (D) y a la mastectomía (M) para 6 pacientes de la cohorte.
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-04-23-16-34-Figura%205.png)
+<img width="1229" height="655" alt="Figura 5" src="https://github.com/user-attachments/assets/4700e1f8-4b45-47e9-966e-401820b9df55" />
 
 *Figura 3:* Esta figura complementa los datos transcriptómicos de la Tabla 5, mostrando la evolución pareada entre D y M, y la comparación basal entre grupos de respuesta.
 
