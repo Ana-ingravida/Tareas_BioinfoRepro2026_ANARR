@@ -1,0 +1,436 @@
+# Tarea 2.4
+
+### Unidad 2
+
+#### Bioinformática e investigación reproducible para análisis genómicos
+
+**Fecha: 5 de noviembre de 2026**
+
+**Autora: Ana Ramírez Rivas**
+
+### Proyecto 1: Do all present-day populations from Europe display the same 3-way admixture?
+
+Poblaciones involucradas:
+
+- GBR.DG: Población de Reino Unido moderna (NE).
+
+- Austria_EN_LBK.AG: Población antigua, Europa del Oeste.
+
+- Cretan.DG: Población moderna, Europa del Sur.
+
+- Luxembourg_Mesolithic.DG: Población de Luxemburgo antigua.
+
+- Russia_Samara_EBA_Yamnaya.AG (EE): Población Rusa antigua.
+
+- Turkey_Marmara_Barcin_N.AG: Población Turca antigua.
+
+*Estadístico Outgroup-F3*: Resultado
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-05-00-Proyecto%201-%20F3.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es positivo.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es mayor a 3, lo que indica que los resultados son estadísticamente significativos.
+
+**Conclusión:**
+
+- Tanto la población Austria_EN_LBK.AG como la población Cretan.DG comparten más ascendencia con la población Turkey_Marmara_Barcin_N.AG, en 2do lugar con Luxembourg_Mesolithic.DG y en 3er lugar con Russia_Samara_EBA_Yamnaya.AG.
+
+- La población GBR.DG, a diferencia de las anteriores, comparte más ascendencia con la población Luxembourg_Mesolithic.DG, en 2do lugar con Russia_Samara_EBA_Yamnaya.AG y en 3er lugar con Turkey_Marmara_Barcin_N.AG.
+
+*Estadístico F4*: Resultados
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-01-46-43-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico es positivo para las poblaciones Austria_EN_LBK.AG y Cretan.DG, lo que indica que la población 3 comparte más deriva genética con 1. El valor del estadístico para GBR.DG es menor a 0, lo que indica mayor afinidad de Pop 2 con Pop 3.
+
+Valor de Z: En este caso el valor de Z es mayor a 3 para las poblaciones Austria_EN_LBK.AG y Cretan.DG, lo que indica evento significativo estadísticamente. El valor de Z es menor a -3 para para GBR.DG, lo que indica evento significativo estadísticamente.
+
+**Conclusión:**
+
+Todas las comparaciones fueron estadísticamente significativas y se condicen con el F3.
+
+*qp-wave*: Resultado del rankdrop
+
+GBR
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-09-13-image.png)
+
+El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
+
+Austria
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-11-31-image.png)
+
+El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
+
+Cretan
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-12-45-image.png)
+
+El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
+
+**Conclusión:**
+
+En los 3 casos resulta suficiente testear 3 flujos génicos, teniendo en cuenta la información demostrada en el F3 y el F4. Para las poblaciones Austria_EN_LBK.AG y Cretan.DG la hipótesis de que el flujo génico venga desde la población Russia_Samara_EBA_Yamnaya.AG se vuelve distante, y para GBR.DG la hipótesis de que el flujo génico venga desde la población Turkey_Marmara_Barcin_N.AG se vuelve distante.
+
+*qp-Adm*: Resultado
+
+GBR
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-43-39-image.png)
+
+El modelo planteado en el F3 y F4 no es factible debido a que existe una proporción de ancestría negativa.
+
+GBR: Análisis con drop de poblaciones en `popdrop`
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-47-04-image.png)
+
+En base a los resultados el mejor modelo de 2 poblaciones es aquel sin la población rusa. Por lo que en este contexto, el modelo que mejor explica un 3-way admixture es un flujo génico que incluye población turca (0.268) y luxemburguesa (0.731).
+
+Austria
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-48-59-image.png)
+
+El modelo planteado en el F3 y F4 es factible debido a que coincide con que la población turca aporta una mayor proporción de ancestría.
+
+Austria: Análisis con drop de poblaciones en `popdrop`
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-49-53-image.png)
+
+En base a los resultados el mejor modelo de 2 poblaciones es aquel sin la población rusa.
+
+Cretan
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-51-20-image.png)
+
+El modelo planteado en el F3 y F4 no es factible debido a que no coincide con que la población turca aporta una mayor proporción de ancestría.
+
+Cretan: Análisis con drop de poblaciones en `popdrop`
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-53-00-image.png)
+
+En base a los resultados el mejor modelo de 2 poblaciones es aquel sin la población rusa.
+
+
+
+### Proyecto 2: Steppe formation model
+
+Poblaciones involucradas:
+
+- Russia_MLBA_Sintashta.AG: Población antigua, cultura sintashta, región al norte de kazajistán.
+- Kazakhstan_Maitan_MLBA_Alakul.AG: Población antigua, kazajistán (Asia central) al noreste del mar caspio.
+- Russia_LBA_Srubnaya_Alakul.SG: Población antigua, cultura srubnaya, la región caucásica –al norte del mar negro y de países como Armenia, georgia o de la república chechena, y cuyo territorio abarcaba también a ucrania y kazjistán.
+- Iran_GanjDareh_N.AG: Población antigua, Sur de Asia. DNA antiguo del neolítico, ubicado en el Ganj Dareh Iraní, al sur del mar caspio.
+- Russia_Sidelkino_HG.SG: Población antigua, Europa del Este.
+
+*Estadístico Outgroup-F3*: Resultado
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-21-41-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es positivo.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es mayor a 3, lo que indica que los resultados son estadísticamente significativos.
+
+**Conclusión:**
+
+Los resultados evidencian que para todas las poblaciones target existe una mayor cercanía a la población Russia_Sidelkino_HG.SG que a la población Iran_GanjDareh_N.AG.
+
+*Estadístico F4*: Resultados
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-27-01-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es menor a 0, lo que indica mayor afinidad de Pop 2 con Pop 3.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
+
+**Conclusión:**
+
+Los resultados refuerzan lo evidenciado en el F3, es decir, que para todas las poblaciones target existe una mayor cercanía a la población Russia_Sidelkino_HG.SG que a la población Iran_GanjDareh_N.AG.
+
+*qp-wave*: Resultado del rankdrop
+
+Russia_MLBA
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-31-42-image.png)
+
+El valor de p > 0,05 para 1 rango (2 flujos génicos), se acepta la hipótesis nula.
+
+Kazakhstan
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-33-02-image.png)
+
+El valor de p > 0,05 para 1 rango (2 flujos génicos), se acepta la hipótesis nula.
+
+Russia_LBA
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-34-32-image.png)
+
+El valor de p > 0,05 para 1 rango (2 flujos génicos), se acepta la hipótesis nula.
+
+**Conclusión:**
+
+En los 3 casos no es necesario testear 2 flujos génicos, esto porque como se ha demostrado en el F3 y el F4, la hipótesis de que el flujo génico venga desde la población ancestral iraní se vuelve distante.
+
+*qp-Adm*: Resultado
+
+Russia_MLBA
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-36-20-image.png)
+
+Los valores indican que la mayor contribución en términos de ancestría proviene de la población Russia_Sidelkino_HG.SG.
+
+Kazakhstan
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-37-22-image.png)
+
+Los valores indican que la mayor contribución en términos de ancestría proviene de la población Russia_Sidelkino_HG.SG.
+
+Russia_LBA
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-38-31-image.png)
+
+Los valores indican que la mayor contribución en términos de ancestría proviene de la población Russia_Sidelkino_HG.SG.
+
+**Conclusión:**
+
+Los resultados del estadístico desmuestran de forma clara de que si hay un mestizaje proveniente de estas zonas, la población Russia_Sidelkino_HG.SG es mucho más probable de ser la candidata de mayor contribución en términos de ancestría a las poblaciones target.
+
+
+
+### Project 3: Peopling of the Americas
+
+Poblaciones involucradas:
+
+- Belize_4900BP.AG: Población antigua de la región de latinoamérica y el caribe.
+- Brazil_MG_C_Sumidouro_EH_HG_10100BP.SG: Población antigua de la región de latinoamérica y el caribe.
+- Chile_Conchali_700BP.AG: Población antigua de la región de latinoamérica.
+- Croatia_BA.AG: Población antigua al Sur de Europa.
+- France_LN.AG: Población antigua al Oeste de Europa.
+- China_AmurRiver_LPaleolithic.AG: Población antigua al Sur de Asia.
+- USA_Anzick_realigned.SG: Población antigua norteamericana, cerca del estrecho de bering.
+- USA_Ancient_Beringian.SG: Población antigua norteamericana, cerca del estrecho de bering.
+- Russia_EastSiberia_UstKyakhta_UP.AG.SG: Población antigua al Este de Europa.
+
+*Estadístico Outgroup-F3*: Resultado
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-26-52-Proyecto%203-%20F3%201.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es positivo.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es mayor a 3, lo que indica que los resultados son estadísticamente significativos.
+
+**Conclusión:**
+
+Los resultados indican que para todas las comparaciones para las poblaciones target las muestras de ADN con mayor flujo génico corresponden a aquellas de Norteamérica, en 2do lugar se encuentra el ADN de la región de Siberia, en 3er lugar el ADN Chino, y, como últimos pues, en menor medida, el ADN europeo. Con estos datos se podría descartar de manera preliminar un flujo génico desde Europa.
+
+Debido a que se sospecha que las muestras de ADN de Norteamérica pueden provenir desde flujos migratorios desde siberia, se decide realizar un F3 para evaluar cercanía de las muestras:
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-25-20-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es positivo.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es mayor a 3, lo que indica que los resultados son estadísticamente significativos.
+
+**Conclusión:**
+
+Con estos resultados se podría decir que efectivamente el flujo génico es más cercano desde Siberia que desde Europa.
+
+*Estadístico F4*: Resultados
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-31-21-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es menor a 0, lo que indica mayor afinidad de Pop 2 con Pop 3.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-32-47-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es menor a 0, lo que indica mayor afinidad de Pop 2 con Pop 3.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-34-37-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es menor a 0, lo que indica mayor afinidad de Pop 2 con Pop 3.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
+
+**Conclusión:**
+
+De acuerdo con los resultados, la población latina tiene mayor flujo génico con la población norteamericana, que con la población europea. Así mismo, la población latina tiene mayor flujo génico con la población siberiana, que con la población china. Finalmente la población latina tiene mayor flujo génico con la población siberiana, que con la población europea.
+
+*qp-wave*: Resultado del rankdrop
+
+Se construyó con las siguientes poblaciones del source para las left population ("Croatia_BA.AG", "China_AmurRiver_LPaleolithic.AG", "USA_Ancient_Beringian.SG", "Russia_EastSiberia_UstKyakhta_UP.AG.SG").
+
+Brazil
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-08-02-50-image.png)
+
+El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
+
+Chile
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-08-07-39-image.png)
+
+El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
+
+Belize
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-08-08-55-image.png)
+
+El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
+
+**Conclusión:**
+
+En los 3 casos el valor de p no se pudo determinar al testear 4 flujos génicos, no obstante al testear 3 flujos génicos se obtuvo que sería una medida suficiente. Según lo demostrado en el F3 y el F4, la hipótesis de que el flujo génico viene principalmente de la región de Siberia (considerando que igual hubo flujo génico desde Siberia a norteamérica y a China) podría explicar este fenómeno.
+
+
+
+### Project 4: Medieval / Iberian admixture
+
+Poblaciones involucradas:
+
+- Spain_Islamic.AG: Población antigua, península ibérica.
+- Spain_Medieval.AG: Población antigua, península ibérica.
+- Spain_NazariPeriod_Muslim.AG: Población antigua, península ibérica.
+- Spain_Islamic_Zira.AG: Población antigua, península ibérica.
+- Spain_Visigoth_Granada.AG: Población antigua, península ibérica.
+- Spain_MLN.AG: Población antigua, península ibérica.
+- Morocco_EN.WGC.SG: Población antigua al norte de África.
+- Yoruba.DG: Población moderna ubicada en la África sub-sahariana occidental (en las actuales Nigeria, Benín y Togo).
+
+*Estadístico Outgroup-F3*: Resultado
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-04-50-25-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es positivo.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es mayor a 3, lo que indica que los resultados son estadísticamente significativos.
+
+**Conclusión:**
+
+Los resultados evidencian que las muestras del target presentan un mayor flujo génico compartido con el ADN ancestral de España, en 2do lugar con el marroquí, y en 3er lugar con la región Yoruba. Se podría decir que puede haber flujo génico, sin embargo, la población habitante de la península ibérica ha permanecido durante milenios en dicha zona geográfica.
+
+*Estadístico F4*: Resultados
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-04-51-52-image.png)
+
+**Interpretación:**
+
+Valor del estadístico: En este caso el valor del estadístico para todas las comparaciones es menor a 0, lo que indica mayor afinidad de Pop 2 con Pop 3.
+
+Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
+
+**Conclusión:**
+
+Todas las poblaciones del target comparten más deriva genética con la población Spain_MLN.AG que con la población marroquí y con la población de Yoruba.
+
+*qp-wave*: Resultado del rankdrop
+
+S.Islamic.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-00-59-image.png)
+
+El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
+
+S.Medieval.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-02-45-image.png)
+
+El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
+
+S.NazariPeriod_Muslim.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-06-17-image.png)
+
+El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
+
+S.Islamic_Zira.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-10-14-image.png)
+
+El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
+
+S.Visigoth_Granada.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-10-50-image.png)
+
+El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
+
+**Conclusión:**
+
+Para todas las comparaciones resulta insuficiente testear 3 flujos génicos; quizás si se retira la población Yoruba (población que probablemente aporte menor contribución de ancestría) para ejecutar este estadístico, se obtengan mejores resultados.
+
+*qp-Adm*: Resultado
+
+S.Islamic.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-14-11-image.png)
+
+Modelo poco confiable.
+
+S.Medieval.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-16-26-image.png)
+
+Modelo inviable.
+
+S.NazariPeriod_Muslim.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-21-09-image.png)
+
+Los valores indican que la mayor contribución en términos de ancestría proviene de la población Spain_MLN.AG.
+
+S.Islamic_Zira.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-23-16-image.png)
+
+Los valores indican que la mayor contribución en términos de ancestría proviene de la población Spain_MLN.AG.
+
+S.Visigoth_Granada.AG
+
+![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-23-55-image.png)
+
+Los valores indican que la mayor contribución en términos de ancestría proviene de la población Spain_MLN.AG.
+
+**Conclusión:**
+
+Las muestras correspondientes a la población S.Islamic y S.Medieval se deben descartar debido a que para S.Medieval el modelo es infactible, al tener un peso mayor a 1 y debido a que para S.Islamic, el ADN marroquí tiene un peso cuyo valor |z| < 3, por lo que no es confiable.
+
+Las muestras de las 3 poblaciones restantes tienen una proporción similar, que fluctúa entre 0.93 y 0.88 de peso del ADN de la península ibérica.
+
+
+
+### Conclusiones
+
+*Proyecto 1:* Los resultados de análisis del F3 y F4 resultan contradictorios con los análisis del qp-Adm para las poblaciones de GBR.DG y Cretan.DG, por lo que se concluye que el modelo planteado inicialmente no es válido (Cretan.DG comparte más ascendencia con la población Turkey_Marmara_Barcin_N.AG; GBR.DG comparte más ascendencia con la población Luxembourg_Mesolithic.DG). Los resultados de análisis del F3 y F4 coinciden con los análisis del qp-Adm para la población de Austria_EN_LBK.AG.
+
+*Proyecto 2:* Todos los análisis indican una mayor cercanía del ADN de la población Russia_Sidelkino_HG.SG con las muestras de ADN objetivo. Se encuentra que no hay diferencias entre estas poblaciones de ADN antiguo, por lo que ante un escenario de mestizaje, la población que tendría una mayor posiblidad de contribución de ancestría sería Russia_Sidelkino_HG.SG. El qp-Wave apunta a que el ADN de Russia_Sidelkino_HG.SG es suficiente para explicar el ADN de las muestras del target, y que el ADN de la población iraní no aporta mucha información nueva, de modo que es poco probable un mestizaje desde esta zona, aún cuando estén geográficamente cercanas.
+
+*Proyecto 3:* De acuerdo a lo reportado en los estadísticos, es posible que no se produjera un flujo génico desde Europa hacia América. Por otra parte aunque se produjera flujo génico desde siberia al norte de américa, diversos eventos han hecho que hayan diferencias importantes entre ambas poblaciones. Finalmente, es posible que hubiera un flujo migratorio desde China hacia zonas cercanas a la región de Siberia, luego esos individuos atravesaron el estrecho de Bering. 
+
+Existe la posibilidad de que se produjeran varias migraciones durante los periodos en los que se pudo atravesar el estrecho de Bering, lo que aumenta la variabilidad genética, y pudiera explicar las diferencias en el ADN de las poblaciones de la región de Siberia y de América del Norte.
+
+*Proyecto 4:* Todos los análisis indican una mayor cercanía del ADN de la población Spain_MLN.AG con las muestras de ADN objetivo (descartando 2 los análisis del qp-Adm antes mencionados). El ADN ancestral proveniente de la época medieval de la península ibérica se ha conservado desde la misma península ibérica.
