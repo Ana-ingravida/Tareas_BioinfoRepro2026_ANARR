@@ -130,7 +130,7 @@ Poblaciones involucradas:
 
 *Estadístico Outgroup-F3*: Resultado
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-21-41-image.png)
+<img width="665" height="156" alt="Proyecto 2- F3" src="https://github.com/user-attachments/assets/b2632b68-c534-40a8-8e95-5ae0cfe001a3" />
 
 **Interpretación:**
 
@@ -144,7 +144,7 @@ Los resultados evidencian que para todas las poblaciones target existe una mayor
 
 *Estadístico F4*: Resultados
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-27-01-image.png)
+<img width="831" height="97" alt="Proyecto 2- F4" src="https://github.com/user-attachments/assets/d2eed930-ba01-42e6-abe8-4b87f8cc4267" />
 
 **Interpretación:**
 
@@ -160,19 +160,19 @@ Los resultados refuerzan lo evidenciado en el F3, es decir, que para todas las p
 
 Russia_MLBA
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-31-42-image.png)
+<img width="561" height="71" alt="Proyecto 2- qpwave rankdrop RussiaML" src="https://github.com/user-attachments/assets/cfe5eb38-b0f6-4f24-930c-9cc62ccd7b19" />
 
 El valor de p > 0,05 para 1 rango (2 flujos génicos), se acepta la hipótesis nula.
 
 Kazakhstan
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-33-02-image.png)
+<img width="563" height="71" alt="Proyecto 2- qpwave rankdrop Kazakh" src="https://github.com/user-attachments/assets/0389c208-7b2d-46d4-af5b-2624548ddff5" />
 
 El valor de p > 0,05 para 1 rango (2 flujos génicos), se acepta la hipótesis nula.
 
 Russia_LBA
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-34-32-image.png)
+<img width="560" height="71" alt="Proyecto 2- qpwave rankdrop RussiaLB" src="https://github.com/user-attachments/assets/56531b19-08c1-4869-9a6c-c36735f9a6f8" />
 
 El valor de p > 0,05 para 1 rango (2 flujos génicos), se acepta la hipótesis nula.
 
@@ -184,19 +184,19 @@ En los 3 casos no es necesario testear 2 flujos génicos, esto porque como se ha
 
 Russia_MLBA
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-36-20-image.png)
+<img width="510" height="76" alt="Proyecto 2- qpadm weight RussiaML" src="https://github.com/user-attachments/assets/72fcc67a-c207-4e2e-8640-b74dc05cc717" />
 
 Los valores indican que la mayor contribución en términos de ancestría proviene de la población Russia_Sidelkino_HG.SG.
 
 Kazakhstan
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-37-22-image.png)
+<img width="553" height="71" alt="Proyecto 2- qpadm weight Kazakh" src="https://github.com/user-attachments/assets/8daae41c-404d-4acd-8f6d-d97bffe52721" />
 
 Los valores indican que la mayor contribución en términos de ancestría proviene de la población Russia_Sidelkino_HG.SG.
 
 Russia_LBA
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-03-38-31-image.png)
+<img width="536" height="64" alt="Proyecto 2- qpadm weight RussiaLB" src="https://github.com/user-attachments/assets/d534e274-2e9f-4cbb-a529-24f7c94a5e14" />
 
 Los valores indican que la mayor contribución en términos de ancestría proviene de la población Russia_Sidelkino_HG.SG.
 
