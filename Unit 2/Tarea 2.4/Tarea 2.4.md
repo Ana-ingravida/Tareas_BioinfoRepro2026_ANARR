@@ -26,7 +26,7 @@ Poblaciones involucradas:
 
 *Estadístico Outgroup-F3*: Resultado
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-05-00-Proyecto%201-%20F3.png)
+<img width="616" height="214" alt="Proyecto 1- F3" src="https://github.com/user-attachments/assets/43e371b8-2bc1-4607-b16d-1533b263199e" />
 
 **Interpretación:**
 
@@ -42,7 +42,7 @@ Valor de Z: En este caso en todas las comparaciones el valor de Z es mayor a 3, 
 
 *Estadístico F4*: Resultados
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-01-46-43-image.png)
+<img width="797" height="92" alt="Proyecto 1- F4" src="https://github.com/user-attachments/assets/fef3120e-60a4-4f0d-8549-176a555a4a77" />
 
 **Interpretación:**
 
@@ -58,19 +58,19 @@ Todas las comparaciones fueron estadísticamente significativas y se condicen co
 
 GBR
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-09-13-image.png)
+<img width="568" height="94" alt="Proyecto 1- qpwave rankdrop GBR" src="https://github.com/user-attachments/assets/adc57dcc-0498-4d8c-9ee4-bb18d6db4627" />
 
 El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
 
 Austria
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-11-31-image.png)
+<img width="569" height="93" alt="Proyecto 1- qpwave rankdrop Austria" src="https://github.com/user-attachments/assets/8940d344-404d-447a-b324-1ee51a257dc8" />
 
 El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
 
 Cretan
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-12-45-image.png)
+<img width="561" height="91" alt="Proyecto 1- qpwave rankdrop Cretan" src="https://github.com/user-attachments/assets/9ec575ce-e53f-41ee-a112-b02df223cb98" />
 
 El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
 
@@ -82,37 +82,37 @@ En los 3 casos resulta suficiente testear 3 flujos génicos, teniendo en cuenta 
 
 GBR
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-43-39-image.png)
+<img width="479" height="89" alt="Proyecto 1- qpadm weight GBR" src="https://github.com/user-attachments/assets/04a57140-4606-49ad-bd51-8ba0691712da" />
 
 El modelo planteado en el F3 y F4 no es factible debido a que existe una proporción de ancestría negativa.
 
 GBR: Análisis con drop de poblaciones en `popdrop`
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-47-04-image.png)
+<img width="1357" height="172" alt="Proyecto 1- qpadm popdrop GBR" src="https://github.com/user-attachments/assets/9f243d66-2c45-4fe4-bd26-25314bf21ea4" />
 
 En base a los resultados el mejor modelo de 2 poblaciones es aquel sin la población rusa. Por lo que en este contexto, el modelo que mejor explica un 3-way admixture es un flujo génico que incluye población turca (0.268) y luxemburguesa (0.731).
 
 Austria
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-48-59-image.png)
+<img width="515" height="90" alt="Proyecto 1- qpadm weight Austria" src="https://github.com/user-attachments/assets/aab28b49-ed43-447a-8d9c-c33ea5b078ba" />
 
 El modelo planteado en el F3 y F4 es factible debido a que coincide con que la población turca aporta una mayor proporción de ancestría.
 
 Austria: Análisis con drop de poblaciones en `popdrop`
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-49-53-image.png)
+<img width="1357" height="174" alt="Proyecto 1- qpadm popdrop Austria" src="https://github.com/user-attachments/assets/5f0193d9-76ea-490e-a9ae-5916ae7a9c1e" />
 
 En base a los resultados el mejor modelo de 2 poblaciones es aquel sin la población rusa.
 
 Cretan
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-51-20-image.png)
+<img width="466" height="90" alt="Proyecto 1- qpadm weight Cretan" src="https://github.com/user-attachments/assets/6112f491-2190-4f6b-83a9-fd79cfb8ba6c" />
 
 El modelo planteado en el F3 y F4 no es factible debido a que no coincide con que la población turca aporta una mayor proporción de ancestría.
 
 Cretan: Análisis con drop de poblaciones en `popdrop`
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-02-53-00-image.png)
+<img width="1357" height="172" alt="Proyecto 1- qpadm popdrop Cretan" src="https://github.com/user-attachments/assets/16e303d4-43d8-4713-9ed6-a7efc2484045" />
 
 En base a los resultados el mejor modelo de 2 poblaciones es aquel sin la población rusa.
 
