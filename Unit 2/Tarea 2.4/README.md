@@ -222,7 +222,7 @@ Poblaciones involucradas:
 
 *Estadístico Outgroup-F3*: Resultado
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-26-52-Proyecto%203-%20F3%201.png)
+<img width="783" height="402" alt="Proyecto 3- F3 1" src="https://github.com/user-attachments/assets/2a9cd0d8-10e1-4d7b-9c95-e0a9dddc6380" />
 
 **Interpretación:**
 
@@ -236,7 +236,7 @@ Los resultados indican que para todas las comparaciones para las poblaciones tar
 
 Debido a que se sospecha que las muestras de ADN de Norteamérica pueden provenir desde flujos migratorios desde siberia, se decide realizar un F3 para evaluar cercanía de las muestras:
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-25-20-image.png)
+<img width="713" height="114" alt="Proyecto 3- F3 2" src="https://github.com/user-attachments/assets/65393eec-bad9-4aab-a008-c79d348462d6" />
 
 **Interpretación:**
 
@@ -250,7 +250,7 @@ Con estos resultados se podría decir que efectivamente el flujo génico es más
 
 *Estadístico F4*: Resultados
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-31-21-image.png)
+<img width="827" height="91" alt="Proyecto 3- F4 1" src="https://github.com/user-attachments/assets/39fc92be-a580-40d0-8d2c-87ec4398bcac" />
 
 **Interpretación:**
 
@@ -258,7 +258,7 @@ Valor del estadístico: En este caso el valor del estadístico para todas las co
 
 Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-32-47-image.png)
+<img width="996" height="140" alt="Proyecto 3- F4 2" src="https://github.com/user-attachments/assets/02a98300-ec1d-4cdc-b92c-40c5dbec6909" />
 
 **Interpretación:**
 
@@ -266,7 +266,7 @@ Valor del estadístico: En este caso el valor del estadístico para todas las co
 
 Valor de Z: En este caso en todas las comparaciones el valor de Z es menor a -3, lo que indica evento significativo estadísticamente.
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-07-34-37-image.png)
+<img width="900" height="93" alt="Proyecto 3- F4 3" src="https://github.com/user-attachments/assets/3eacee84-f2be-4b27-beb3-6597b658a8b4" />
 
 **Interpretación:**
 
@@ -284,19 +284,19 @@ Se construyó con las siguientes poblaciones del source para las left population
 
 Brazil
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-08-02-50-image.png)
+<img width="565" height="114" alt="Proyecto 3- qpwave rankdrop Brazil" src="https://github.com/user-attachments/assets/0b3bdddc-0481-47fa-a527-7b6eba8c6f54" />
 
 El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
 
 Chile
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-08-07-39-image.png)
+<img width="561" height="114" alt="Proyecto 3- qpwave rankdrop Chile" src="https://github.com/user-attachments/assets/0727e1a5-c568-400b-acf1-34a75075dfc2" />
 
 El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
 
 Belize
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-08-08-55-image.png)
+<img width="559" height="112" alt="Proyecto 3- qpwave rankdrop Belize" src="https://github.com/user-attachments/assets/bf3c1e07-ad8d-4ea4-98f9-78c8e15f1af7" />
 
 El valor de p > 0,05 para 2 rangos (3 flujos génicos), se acepta la hipótesis nula.
 
@@ -321,7 +321,7 @@ Poblaciones involucradas:
 
 *Estadístico Outgroup-F3*: Resultado
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-04-50-25-image.png)
+<img width="664" height="338" alt="Proyecto 4- F3" src="https://github.com/user-attachments/assets/149d6478-cf6c-4359-8770-7bc13b052d91" />
 
 **Interpretación:**
 
@@ -335,7 +335,7 @@ Los resultados evidencian que las muestras del target presentan un mayor flujo g
 
 *Estadístico F4*: Resultados
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-04-51-52-image.png)
+<img width="742" height="131" alt="Proyecto 4- F4" src="https://github.com/user-attachments/assets/78a93a6a-0f27-4139-bae8-169506c55d45" />
 
 **Interpretación:**
 
@@ -351,7 +351,7 @@ Todas las poblaciones del target comparten más deriva genética con la poblaci�
 
 S.Islamic.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-00-59-image.png)
+<img width="564" height="94" alt="Proyecto 4- qpwave rankdrop SIsla" src="https://github.com/user-attachments/assets/8352553e-c56e-4670-9dcc-2c171f368ad0" />
 
 El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
 
