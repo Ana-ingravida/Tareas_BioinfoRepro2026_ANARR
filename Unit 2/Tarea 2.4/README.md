@@ -357,25 +357,25 @@ El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis
 
 S.Medieval.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-02-45-image.png)
+<img width="567" height="94" alt="Proyecto 4- qpwave rankdrop SMedieval" src="https://github.com/user-attachments/assets/7b3d2689-acc4-4b5f-9a4e-a59db9bb823c" />
 
 El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
 
 S.NazariPeriod_Muslim.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-06-17-image.png)
+<img width="566" height="93" alt="Proyecto 4- qpwave rankdrop SNaza" src="https://github.com/user-attachments/assets/be8ae782-26e9-4a58-8f43-ebbf82054a26" />
 
 El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
 
 S.Islamic_Zira.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-10-14-image.png)
+<img width="559" height="94" alt="Proyecto 4- qpwave rankdrop SIslaZira" src="https://github.com/user-attachments/assets/faef18ac-4935-4612-8fdd-26f6792f210e" />
 
 El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
 
 S.Visigoth_Granada.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-10-50-image.png)
+<img width="563" height="89" alt="Proyecto 4- qpwave rankdrop SVisi" src="https://github.com/user-attachments/assets/2679a6f9-8dc7-4602-95e0-71b1fbeb22c8" />
 
 El valor de p < 0,05 para 2 rangos (3 flujos génicos), se rechaza la hipótesis nula.
 
@@ -387,31 +387,31 @@ Para todas las comparaciones resulta insuficiente testear 3 flujos génicos; qui
 
 S.Islamic.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-14-11-image.png)
+<img width="443" height="83" alt="Proyecto 4- qpadm weight SIsla" src="https://github.com/user-attachments/assets/1ab2b1ad-2ec0-4393-be16-d878ea095fc2" />
 
 Modelo poco confiable.
 
 S.Medieval.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-16-26-image.png)
+<img width="455" height="88" alt="Proyecto 4- qpadm weight SMedieval" src="https://github.com/user-attachments/assets/95f96b07-1f80-4292-a66e-dcf4fc202ecd" />
 
 Modelo inviable.
 
 S.NazariPeriod_Muslim.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-21-09-image.png)
+<img width="524" height="94" alt="Proyecto 4- qpadm weight SNaza" src="https://github.com/user-attachments/assets/f8c05bff-3639-4840-a6c3-b19af7cb417e" />
 
 Los valores indican que la mayor contribución en términos de ancestría proviene de la población Spain_MLN.AG.
 
 S.Islamic_Zira.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-23-16-image.png)
+<img width="483" height="96" alt="Proyecto 4- qpadm weight SIslaZira" src="https://github.com/user-attachments/assets/a0fe9620-0011-4152-838f-85c531d4047f" />
 
 Los valores indican que la mayor contribución en términos de ancestría proviene de la población Spain_MLN.AG.
 
 S.Visigoth_Granada.AG
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-11-09-05-23-55-image.png)
+<img width="506" height="90" alt="Proyecto 4- qpadm weight SVisi" src="https://github.com/user-attachments/assets/4da47635-f7ac-4149-8c93-82459d621952" />
 
 Los valores indican que la mayor contribución en términos de ancestría proviene de la población Spain_MLN.AG.
 
