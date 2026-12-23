@@ -28,7 +28,7 @@
    
    N° de variantes= 4450360.
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-21-12-07-image.png)
+   <img width="644" height="146" alt="Evidencia 1 tarea 2 2" src="https://github.com/user-attachments/assets/b4eb441b-41ba-4846-8cdd-1b9e49b4ab13" />
    
    *Figura 1:* Resultado obtenido al aplicar los códigos propuestos para calcular el n° de individuos y variantes en el archivo.
 
