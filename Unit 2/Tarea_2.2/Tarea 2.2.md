@@ -42,9 +42,9 @@
    
    N° de sitios que no tienen datos perdidos: 382.626.
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-21-27-28-image.png)
+   <img width="649" height="226" alt="Evidencia 2 1tarea 2 2" src="https://github.com/user-attachments/assets/c46cbc1b-5629-40b6-9654-9ae1e5b0bdf7" />
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-21-26-29-image.png)
+   <img width="649" height="163" alt="Evidencia 2 2 tarea 2 2" src="https://github.com/user-attachments/assets/5c428ed0-f58a-4c80-a274-be135c873571" />
    
    *Figura 2:* Resultado obtenido al aplicar el comando `vcftools --vcf` para calcular el n° de sitios que no tienen datos perdidos en el archivo.
 
@@ -58,7 +58,7 @@
    vcftools --gzvcf /datos/compartido/ChileGenomico/GATK_ChGdb_recalibrated.autosomes.12262013.snps.known.vcf --chr 1 --from-bp 20000000 --to-bp 22000000 --recode -c  > ./data/CLG_Chr1_20-24Mb.vcf
    ```
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-21-44-13-image.png)
+   <img width="649" height="99" alt="Evidencia 3 tarea 2 2" src="https://github.com/user-attachments/assets/b6f0f27a-38b4-41b6-81ad-4f34622a87f1" />
    
    *Figura 3:* Se muestra el archivo creado dentro de la carpeta `data` en el directorio personal.
 
@@ -72,9 +72,9 @@
    
    N° de variantes en el archivo generado: 2.933.
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-01-00-image.png)
+   <img width="652" height="160" alt="Evidencia 4 1 tarea 2 2" src="https://github.com/user-attachments/assets/4d6f3fb2-7de7-4f68-ac3d-c65ecb6dd18b" />
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-03-16-image.png)
+   <img width="651" height="98" alt="Evidencia 4 2 tarea 2 2" src="https://github.com/user-attachments/assets/7a71ac7a-8d82-411c-aa16-fd7bbb06d7be" />
    
    *Figura 4:* Se muestra el resultado al aplicar el código propuesto para calcular el n° de variantes en el archivo creado previamente.
 
@@ -88,9 +88,9 @@
    
    Al aplicar el comando `vcftools --depth` se genera el siguiente output:
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-20-35-image.png)
+   <img width="652" height="178" alt="Evidencia 5 1 tarea 2 2" src="https://github.com/user-attachments/assets/4f0fee62-2dab-480f-bc40-8a766ae27ca6" />
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-21-54-Evidencia%205.2%20tarea%202.2.png)
+   <img width="279" height="322" alt="Evidencia 5 2 tarea 2 2" src="https://github.com/user-attachments/assets/71b9c05c-7908-4e4a-8dd6-10f9c3f65011" />
    
    *Figura 5:* Se muestra el output generado, para reportar la cobertura promedio para todos los individuos del set de datos, al aplicar el código propuesto.
 
@@ -102,9 +102,9 @@
    vcftools --vcf ./data/CLG_Chr1_20-22Mb.vcf --freq --out ./data/CLG_Chr1_20-22Mb_frec.frq
    ```
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-31-51-image.png)
+   <img width="653" height="174" alt="Evidencia 6 1 tarea 2 2" src="https://github.com/user-attachments/assets/e7ad651f-a233-4b03-9754-a7d200732ea8" />
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-28-36-image.png)
+   <img width="667" height="355" alt="Evidencia 6 2 tarea 2 2" src="https://github.com/user-attachments/assets/2b620c53-4c7e-4554-bbf2-57dc3562fd37" />
    
    *Figura 6:* Se muestra el output generado, para reportar la frecuencia de cada alelo para todos los individuos dentro del archivo, al aplicar el código propuesto.
 
@@ -118,9 +118,9 @@
    
    Al utilizar el comando `wc -l` con el archivo generado `CLG_Chr1_20-22Mb_frec_bialelicas.frq`, se puede saber el n° de variantes bialélicas resultantes: 2933
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-42-53-image.png)
+   <img width="650" height="405" alt="Evidencia 7 1 tarea 2 2" src="https://github.com/user-attachments/assets/b67eeca0-a7f5-44d3-8557-e97b92344b11" />
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-47-55-image.png)
+   <img width="650" height="49" alt="Evidencia 7 2 tarea 2 2" src="https://github.com/user-attachments/assets/28022d62-151d-47ff-ab28-0d0847df2e0d" />
    
    *Figura 7:* Se muestra el output generado, al filtrar para obtener variantes bialélicas en el archivo de frecuencia, al aplicar el código propuesto.
 
@@ -136,9 +136,9 @@
    
    Inicialmente, se tenían 2.933 variantes reportadas, luego de aplicar el filtro se reportan 2.441, por lo cual el n° de sitios que tienen una frecuencia del alelo menor <0.05 es **492**.
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-01-04-image.png)
+   <img width="650" height="191" alt="Evidencia 9 1 tarea 2 2" src="https://github.com/user-attachments/assets/16b980f1-3883-4447-b8ff-e7fba3694dc6" />
    
-   ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-22-58-17-image.png)
+   <img width="461" height="50" alt="Evidencia 9 2 tarea 2 2" src="https://github.com/user-attachments/assets/64241341-99c4-4e0f-9a5d-57048530ad80" />
    
    *Figura 9:* Resultado al aplicar el filtro `--maf 0.05` en el archivo creado.
 
@@ -150,9 +150,9 @@
     vcftools --gzvcf CLG_Chr1_20-22Mb.vcf --het --out CLG_Chr1_20-22Mb_het
     ```
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-09-09-image.png)
+    <img width="661" height="165" alt="Evidencia 10 1 tarea 2 2" src="https://github.com/user-attachments/assets/7dda9c79-b1ab-4940-8c8b-9c59964dd4a4" />
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-08-28-image.png)
+    <img width="412" height="324" alt="Evidencia 10 2 tarea 2 2" src="https://github.com/user-attachments/assets/e5b584c6-1854-48c9-942e-7401d9002902" />
     
     *Figura 10:* Se muestra el output generado al utilizar el comando `--het` en el archivo, al aplicar el código propuesto.
 
@@ -164,9 +164,9 @@
     vcftools --vcf CLG_Chr1_20-22Mb.vcf --site-pi --out nucleotide_diversity
     ```
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-18-57-image.png)
+    <img width="653" height="165" alt="Evidencia 11 1 tarea 2 2" src="https://github.com/user-attachments/assets/170fb323-de37-4dc5-afbf-d0a71e830cec" />
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-14-41-image.png)
+    <img width="325" height="373" alt="Evidencia 11 2 tarea 2 2" src="https://github.com/user-attachments/assets/116f5fea-877d-4924-a9b3-c083f8225e41" />
     
     *Figura 11:* Se muestra el output generado al aplicar el código propuesto, para calcular la diversidad nucleotídica por sitio.
 
@@ -180,9 +180,9 @@
     
     Con este código se generaron 2 archivos: 1) Nuevo archivo filtrado: `CLG_Chr1_20-22Mb.recode.vcf` 2) Archivo log con información del proceso: `CLG_Chr1_20-22Mb_maf.log`
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-39-03-image.png)
+    <img width="654" height="187" alt="Evidencia 12 1 tarea 2 2" src="https://github.com/user-attachments/assets/b5bb0d13-be02-489f-8daa-0cf8ec7b3e27" />
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-39-51-image.png)
+    <img width="573" height="178" alt="Evidencia 12 2 tarea 2 2" src="https://github.com/user-attachments/assets/97002f6e-6fc6-4526-a8a0-9e2df2e37770" />
     
     *Figura 12:* Creación de archivos al aplicar el código propuesto para filtrar los sitios que tengan una frecuencia del alelo menor <0.05.
 
@@ -194,7 +194,7 @@
     plink --vcf CLG_Chr1_20-22Mb_maf.recode.vcf --make-bed --double-id --out maf_menor_005
     ```
     
-    ![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-10-09-23-45-49-image.png)
+    <img width="653" height="593" alt="Evidencia 13 tarea 2 2" src="https://github.com/user-attachments/assets/10a13436-a14d-4c82-a7e7-a11f90a3c901" />
     
     *Figura 13:* Se muestran los archivos .bed, .bim y .fam creados luego de aplicar el código propuesto.
 
