@@ -117,7 +117,7 @@ cat("Muestras (DE):", ncol(myDE), "\n")
 table(colnames(myDE))
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-35-46-image.png)
+<img width="546" height="227" alt="Evidencia 1" src="https://github.com/user-attachments/assets/9b33013e-299d-4ad5-8f6b-c7bb91373eaf" />
 
 *Figura 1*: Resultado al aplicar el código propuesto. El análisis se inicia con **2214 sondas** tras normalización y filtros de detección. Quedan **111 sondas DE** (filtradas por genotipo / tratamiento / interacción)
 
@@ -161,7 +161,7 @@ for (k in 2:15) {
 
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-44-42-SSQ_by_K_using_kmeans2.png)
+<img width="800" height="600" alt="SSQ_by_K_using_kmeans2" src="https://github.com/user-attachments/assets/4584e7b5-e1ae-4aac-ab37-2952e1421f99" />
 
 *Figura 2*: Gráfico de codo o  de suma de cuadrados intra-clúster. En este gráfico la bajada es gradual y continua (sin un quiebre muy marcado), esto podría indicar que el criterio del codo por sí solo es ambiguo.
 
@@ -178,13 +178,13 @@ mydata_2 <- data.frame(samples_mat, fit$cluster)
 head(mydata_2)
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-50-35-image.png)
+<img width="531" height="707" alt="Evidencia 2" src="https://github.com/user-attachments/assets/f39ffd39-98bc-4fca-8a0c-2f7b4f99d0d1" />
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-51-49-image.png)
+<img width="532" height="709" alt="Evidencia 2 1" src="https://github.com/user-attachments/assets/0acc56b9-136b-4dbf-8be1-93b4c8a2d83c" />
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-52-25-image.png)
+<img width="532" height="706" alt="Evidencia 2 2" src="https://github.com/user-attachments/assets/3e85cd87-91cc-4467-82b8-11f76f03bfa1" />
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-54-04-image.png)
+<img width="534" height="171" alt="Evidencia 2 3" src="https://github.com/user-attachments/assets/d6af0b53-5a01-4a34-ac2e-f1739d85e767" />
 
 *Figura 3:* Copia de mydata, llamada mydata2, que agrega una columna final con el número de clúster asignado a cada fila por el modelo k-means.
 
@@ -194,11 +194,11 @@ head(mydata_2)
 aggregate(mydata_2,by=list(fit$cluster),FUN=mean)
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-58-57-image.png)
+<img width="562" height="712" alt="Evidencia 3" src="https://github.com/user-attachments/assets/de529f66-a1f1-438e-9f85-437beb584a2b" />
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-22-59-43-image.png)
+<img width="562" height="708" alt="Evidencia 3 1" src="https://github.com/user-attachments/assets/49134d00-28e6-4bc5-bbad-0a53af28d40a" />
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-23-00-35-image.png)
+<img width="565" height="462" alt="Evidencia 3 2" src="https://github.com/user-attachments/assets/531dc259-73ec-485d-80c1-46ef0e75cf2b" />
 
 *Figura 4:* Se calcula el promedio de cada columna numérica de `mydata_2` agrupando las filas según los clústeres de k-means.
 
@@ -230,7 +230,7 @@ clusplot(pc2, fit$cluster, color = TRUE, shade = TRUE,
 dev.off() > dev.off()
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-23-07-22-Clusplot_muestra_k6_2.png)
+<img width="600" height="500" alt="Clusplot_muestra_k6_2" src="https://github.com/user-attachments/assets/68b4a02b-9c11-4a8c-8969-268faa91ec27" />
 
 *Figura 5:* En el gráfico se observan las muestras escaladas proyectadas en dos componentes que explican el 100 % de la variabilidad, agrupadas en k=6 clústeres de k-means. 
 
@@ -269,7 +269,7 @@ dev.off()
 
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-23-16-54-Clusplot_sondas_k6.png)
+<img width="900" height="700" alt="Clusplot_sondas_k6" src="https://github.com/user-attachments/assets/902c7db3-4aca-420b-8355-5704ed4b1dd8" />
 
 *Figura 6:* En el gráfico se observan las sondas en dos componentes principales que explican el 100 % de la variabilidad, agrupadas en k=6 clústeres de k-means, separados y sin solapamiento.
 Se distinguen 6 grupos de pequeño tamaño, destacando un punto aislado en la parte superior que forma un clúster individual y otros grupos muy compactos. Esta configuración podría sugerir que el número de clústeres (k=6) podría ser muy alto para la cantidad de puntos graficados, o bien que las sondas tienen perfiles de expresión muy divergentes entre sí. 
@@ -319,7 +319,7 @@ fit <- hclust(d, method="ward.D")
 dev.off()
 ```
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-23-29-48-hclust_samples.png)
+<img width="600" height="500" alt="hclust_samples" src="https://github.com/user-attachments/assets/40d3df1c-4abc-40c4-a2ac-779516fadfcc" />
 
 *Figura 7:* Este gráfico corresponde a un dendrograma de agrupamiento jerárquico, el cual agrupa sondas según la similitud de sus perfiles de expresión.
 A una altura cercana a 25–30 se distinguen 3 grandes clústeres principales separados, el salto más alto se observa cerca de 40, lo que divide el conjunto en 2 grandes ramas.
@@ -328,7 +328,7 @@ Dentro de cada rama principal existen subgrupos más compactos a alturas menores
 groups <- cutree(fit, k=6) # cut tree into 6 clusters
 groups
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-23-23-34-31-image.png)
+<img width="550" height="541" alt="Evidencia 4" src="https://github.com/user-attachments/assets/81f00990-87ed-47bd-9100-6875f404e91b" />
 
 *Figura 8:* Resultado gráfico al aplicar el código propuesto. Cada etiqueta "ILMN_" es una sonda del microarray y el número que aparece debajo (1 a 6) es el clúster al que fue asignada al cortar el dendrograma en k = 6 grupos.   
 
