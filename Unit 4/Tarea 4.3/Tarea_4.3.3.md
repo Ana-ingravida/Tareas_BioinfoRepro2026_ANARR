@@ -126,7 +126,7 @@ rawcounts <- rawcounts[keep,]
 
 **3.- Expresión Diferencial para Medios de Cultivo**
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-25-23-39-24-image.png)
+<img width="367" height="596" alt="Tabla 1" src="https://github.com/user-attachments/assets/a22c9d16-79f3-4324-9ca9-b3900bbe9ada" />
 
 *Tabla 1:* Comparación entre condiciones planctónicas y de biopelícula.
 
@@ -134,7 +134,7 @@ Al comparar ambas condiciones de medio de cultivo, se identificó un conjunto de
 
 **4.- Expresión Diferencial para Genotipos**
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-25-23-45-43-image.png)
+<img width="366" height="617" alt="Tabla 2" src="https://github.com/user-attachments/assets/80b941ef-78e9-4c49-9493-735645cee2ab" />
 
 *Tabla 2:* Comparación entre genotipos (mutante/wild type).
 
@@ -142,7 +142,7 @@ Luego de remover los genes diferencialmente expresados por el medio de cultivo, 
 
 **5.- Pseudoconteos para cada gen**
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-25-22-36-39-image.png)
+<img width="566" height="270" alt="Pseudoconteos de genes" src="https://github.com/user-attachments/assets/f8b4b238-bf42-4415-acae-42190a1e6faf" />
 
 *Figura 1*: Observar aquellos genes que estan sobre y sub-expresados según las condiciones del medio de cultivo
 
@@ -150,7 +150,7 @@ En el gráfico de dispersión de niveles de expresión de genes se define el *ej
 
 **6.- Expresión diferencial asociada al genotipo**
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-25-22-39-14-image.png)
+<img width="569" height="261" alt="Expresión diferencial asociada al genotipo" src="https://github.com/user-attachments/assets/eb77024f-cea7-473c-960f-1ab8c9f1cfe0" />
 
 *Figura 2*: Observar que genes estan sobre y sub-expresados según los genotipos.
 
@@ -158,7 +158,7 @@ En el gráfico de dispersión de niveles de expresión de genes se define el *ej
 
 **7.- Histograma de Valores P**
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-25-22-42-47-image.png)
+<img width="566" height="278" alt="Histograma" src="https://github.com/user-attachments/assets/b071f67e-aef8-4994-8296-993f4e4634bb" />
 
 *Figura 3*: Observar la distribución de significancia de genes que estan expresados de manera diferencial.
 
@@ -166,7 +166,8 @@ En el gráfico tipo histograma, se observa la frecuencia de genes según expresi
 
 **8.- Valores P vs FDR**
 
-![](C:\Users\cosit\AppData\Roaming\marktext\images\2026-12-25-22-44-50-image.png)
+<img width="567" height="265" alt="Distribución" src="https://github.com/user-attachments/assets/7afc53be-01b3-44fa-9be7-ba90a3d91783" />
+
 
 *Figura 4*: Observar la distribución de significancia de genes que estan expresados de manera diferencial cuando se ha realizado una corrección por pruebas múltiples.
 
